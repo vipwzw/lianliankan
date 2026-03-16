@@ -1,0 +1,55 @@
+{
+  "initialState": {
+    "gameId": "game_initial",
+    "mode": "classic",
+    "difficulty": "easy",
+    "timeLimit": 300,
+    "elapsedTime": 0,
+    "score": 0,
+    "combo": 0,
+    "maxCombo": 0,
+    "moves": 0,
+    "isPaused": false,
+    "isGameOver": false
+  },
+  "midGameState": {
+    "gameId": "game_mid",
+    "mode": "classic",
+    "difficulty": "normal",
+    "timeLimit": 300,
+    "elapsedTime": 150,
+    "score": 5000,
+    "combo": 3,
+    "maxCombo": 5,
+    "moves": 15,
+    "isPaused": false,
+    "isGameOver": false
+  },
+  "endGameState": {
+    "gameId": "game_end",
+    "mode": "classic",
+    "difficulty": "hard",
+    "timeLimit": 180,
+    "elapsedTime": 180,
+    "score": 12000,
+    "combo": 0,
+    "maxCombo": 8,
+    "moves": 30,
+    "isPaused": false,
+    "isGameOver": true,
+    "result": "win"
+  },
+  "timeChallengeState": {
+    "gameId": "game_time_challenge",
+    "mode": "time-challenge",
+    "difficulty": "normal",
+    "timeLimit": 60,
+    "elapsedTime": 45,
+    "score": 3000,
+    "combo": 2,
+    "maxCombo": 4,
+    "moves": 12,
+    "isPaused": false,
+    "isGameOver": false
+  }
+}

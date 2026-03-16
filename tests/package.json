@@ -1,0 +1,33 @@
+{
+  "name": "lianliankan-ui-automation-tests",
+  "version": "1.0.0",
+  "description": "连连看微信小游戏界面自动化测试",
+  "scripts": {
+    "test:e2e": "cypress run --spec \"cypress/e2e/**/*.cy.js\"",
+    "test:component": "cypress run --component --spec \"cypress/component/**/*.cy.js\"",
+    "test:visual": "cypress run --spec \"cypress/e2e/visual-regression.cy.js\"",
+    "test:performance": "cypress run --spec \"cypress/e2e/performance-test.cy.js\"",
+    "test:all": "npm run test:e2e && npm run test:component",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "generate-report": "node scripts/generate-report.js"
+  },
+  "devDependencies": {
+    "cypress": "^13.0.0",
+    "@cypress/cocos": "^1.0.0",
+    "mocha": "^10.0.0",
+    "chai": "^4.3.0",
+    "sinon": "^15.0.0",
+    "cypress-image-snapshot": "^4.0.0",
+    "cypress-real-events": "^1.7.0",
+    "@percy/cypress": "^3.1.0",
+    "cypress-mochawesome-reporter": "^3.0.0",
+    "cypress-wait-until": "^2.0.0",
+    "cypress-network-idle": "^1.0.0",
+    "cypress-plugin-snapshots": "^1.4.4",
+    "fs-extra": "^11.0.0"
+  },
+  "keywords": ["cypress", "automation", "ui-testing", "wechat-game", "cocos-creator"],
+  "author": "Test Team",
+  "license": "MIT"
+}

@@ -1,0 +1,39 @@
+{
+  "testUser": {
+    "userId": "user_123456",
+    "nickName": "测试玩家",
+    "avatarUrl": "https://example.com/avatar1.jpg",
+    "gender": 1,
+    "city": "北京",
+    "country": "中国",
+    "coins": 5000,
+    "energy": 100,
+    "level": 10,
+    "experience": 1000
+  },
+  "premiumUser": {
+    "userId": "user_premium_001",
+    "nickName": "VIP玩家",
+    "avatarUrl": "https://example.com/vip_avatar.jpg",
+    "gender": 2,
+    "city": "上海",
+    "country": "中国",
+    "coins": 20000,
+    "energy": 200,
+    "level": 20,
+    "experience": 5000,
+    "vipLevel": 3
+  },
+  "newUser": {
+    "userId": "user_new_001",
+    "nickName": "新手玩家",
+    "avatarUrl": "https://example.com/new_avatar.jpg",
+    "gender": 0,
+    "city": "广州",
+    "country": "中国",
+    "coins": 100,
+    "energy": 30,
+    "level": 1,
+    "experience": 0
+  }
+}
